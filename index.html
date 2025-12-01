@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sai Kiran Sangeeta | Sr. Citrix / AVD / Windows Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Sr. Citrix / AVD / Windows Administrator and IT Infrastructure Specialist with 7+ years of experience."
+  />
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-alt: #0b1020;
+      --card: #111827;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --text: #e5e7eb;
+      --text-soft: #9ca3af;
+      --border-soft: rgba(148, 163, 184, 0.3);
+      --badge-bg: rgba(15, 118, 110, 0.1);
+      --badge-text: #5eead4;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.65);
+      --radius-lg: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top, #111827 0, #020617 55%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+    }
+
+    .hero-text {
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+
+    .name-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 3px 10px 3px 4px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      margin-bottom: 12px;
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .name-pill-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #f9fafb, #22c55e 40%, #22c55e 60%, #14532d 100%);
+      box-shadow: 0 0 16px rgba(34, 197, 94, 0.8);
+      border: 3px solid rgba(15, 23, 42, 0.95);
+    }
+
+    .hero-title {
+      font-size: clamp(1.9rem, 2.4vw + 1.1rem, 2.6rem);
+      letter-spacing: 0.03em;
+      margin-bottom: 6px;
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-soft);
+      max-width: 540px;
+    }
+
+    .tagline {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: #a5b4fc;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      font-size: 0.86rem;
+      color: var(--text-soft);
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      white-space: nowrap;
+    }
+
+    .chip-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 6px rgba(34, 197, 94, 0.8);
+    }
+
+    .contact {
+      flex: 0 0 235px;
+      max-width: 100%;
+      padding: 14px 16px;
+      border-radius: var(--radius-lg);
+      background: radial-gradient(circle at top left, #0f172a, #020617);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      font-size: 0.88rem;
+    }
+
+    .contact-title {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 8px;
+      word-break: break-all;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      min-width: 52px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .contact-value {
+      font-size: 0.9rem;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.2fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 880px) {
+      main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .contact {
+        order: 3;
+        width: 100%;
+      }
+      header {
+        margin-bottom: 18px;
+      }
+    }
+
+    section {
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 1.02rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, rgba(148, 163, 184, 0.6), transparent);
+    }
+
+    .card {
+      background: linear-gradient(
+        145deg,
+        rgba(15, 23, 42, 0.97),
+        rgba(15, 23, 42, 0.92)
+      );
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-soft);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .summary {
+      font-size: 0.93rem;
+      color: var(--text-soft);
+    }
+
+    .summary strong {
+      color: #e5e7eb;
+      font-weight: 600;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      font-size: 0.86rem;
+    }
+
+    .skill-block-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 4px;
+      color: #a5b4fc;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .badge {
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid rgba(45, 212, 191, 0.4);
+      white-space: nowrap;
+    }
+
+    .experience-item {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+    }
+
+    .experience-item::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 6px;
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #38bdf8;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
+    }
+
+    .exp-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px;
+      margin-bottom: 4px;
+    }
+
+    .exp-role {
+      font-weight: 600;
+    }
+
+    .exp-company {
+      color: #a5b4fc;
+      font-weight: 500;
+    }
+
+    .exp-meta {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+    }
+
+    .exp-bullets {
+      margin-top: 6px;
+      padding-left: 10px;
+    }
+
+    .exp-bullets li::before {
+      content: "–";
+      margin-right: 6px;
+      color: var(--accent);
+    }
+
+    .sidebar-card {
+      margin-bottom: 14px;
+      font-size: 0.86rem;
+    }
+
+    .cert-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .cert-item {
+      margin-bottom: 8px;
+    }
+
+    .cert-name {
+      font-weight: 500;
+    }
+
+    .cert-meta {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+    }
+
+    footer {
+      margin-top: 24px;
+      font-size: 0.76rem;
+      color: var(--text-soft);
+      text-align: center;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="hero-text">
+        <div class="name-pill">
+          <span class="name-pill-dot"></span>
+          Open to Sr. Citrix / AVD / Windows roles
+        </div>
+        <h1 class="hero-title">Sai Kiran Sangeeta</h1>
+        <p class="hero-subtitle">
+          Sr. Citrix / AVD / Windows Administrator &amp; IT Infrastructure Specialist
+          with 7+ years of experience across Citrix, Azure Virtual Desktop, Windows
+          Server and VMware in large enterprise environments.
+        </p>
+        <p class="tagline">
+          Citrix XenApp/XenDesktop • PVS / MCS • NetScaler • AVD • FSLogix •
+          VMware ESXi / vCenter • ITIL Operations
+        </p>
+
+        <div class="hero-meta">
+          <div class="chip">
+            <span class="chip-dot"></span>
+            7+ years experience
+          </div>
+          <div class="chip">Citrix &amp; AVD Specialist</div>
+          <div class="chip">Hyderabad, India (IST)</div>
+        </div>
+      </div>
+
+      <aside class="contact">
+        <div class="contact-title">Contact</div>
+        <div class="contact-item">
+          <div class="contact-label">Phone</div>
+          <div class="contact-value">+91-9494259982</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <div class="contact-value">
+            <a href="mailto:kiran.sangeeta99@gmail.com">kiran.sangeeta99@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">LinkedIn</div>
+          <div class="contact-value">
+            <a href="https://www.linkedin.com/in/saikiran-sangeeta-b8bab2256/" target="_blank"
+              >linkedin.com/in/saikiran-sangeeta-b8bab2256</a
+            >
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Hyderabad, India</div>
+        </div>
+      </aside>
+    </header>
+
+    <main>
+      <!-- Left column -->
+      <div>
+        <!-- Summary -->
+        <section>
+          <h2>Summary</h2>
+          <div class="card summary">
+            IT Infrastructure Specialist with <strong>7+ years</strong> of hands-on
+            experience in <strong>Citrix Administration, Azure Virtual Desktop (AVD),
+            Windows Server</strong> and <strong>VMware</strong> across large-scale,
+            global enterprises. Specialized in
+            <strong>Citrix XenApp/XenDesktop (6.5–2402 LTSR)</strong>, PVS/MCS,
+            <strong>NetScaler</strong>, <strong>FSLogix</strong>, and Azure workloads,
+            with a strong focus on <strong>performance optimization, MFA integration,
+            VDI lifecycle management</strong> and ITIL-based operations.
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section>
+          <h2>Experience</h2>
+          <div class="card">
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">
+                    Sr. Citrix / Azure Administrator
+                  </div>
+                  <div class="exp-company">
+                    NTT DATA, Hyderabad
+                  </div>
+                </div>
+                <div class="exp-meta">Oct 2022 – Present</div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  L2 ownership for global Citrix environments with 5000+ concurrent users,
+                  handling escalations and ensuring high availability for business-critical
+                  applications.
+                </li>
+                <li>
+                  Administered Citrix XenApp/XenDesktop 6.x–7.x/7.15/1912/2203/2402, including
+                  StoreFront, Web Interface, Delivery Groups, and policies.
+                </li>
+                <li>
+                  Managed core Citrix infrastructure: DDC, PVS/MCS, vDisks, golden images,
+                  ISO updates and master images across pooled and dedicated VDI.
+                </li>
+                <li>
+                  Administered Symantec VIP MFA (token provisioning, activation/deactivation,
+                  enrollment and troubleshooting) across StoreFront and NetScaler.
+                </li>
+                <li>
+                  Supported Citrix Cloud, NetScaler and Azure: load balancing, SSL
+                  certificates, session policies and ICA/IMA troubleshooting.
+                </li>
+                <li>
+                  Resolved profile corruption, login failures, session slowness and connection
+                  drops; improved overall VDI stability to 99.7% uptime.
+                </li>
+                <li>
+                  Managed XenApp 6.5 via AppCenter, including app publishing, session
+                  shadowing, printer mapping and server load evaluation.
+                </li>
+                <li>
+                  Performed daily health checks, patch compliance and proactive monitoring to
+                  reduce incident volume by 30%.
+                </li>
+                <li>
+                  Supported VMware ESXi/vCenter for Citrix workloads:
+                  snapshots, cloning, VM templates and vMotion troubleshooting.
+                </li>
+                <li>
+                  Leveraged Citrix Director and EdgeSight for monitoring, reporting and
+                  performance tuning.
+                </li>
+                <li>
+                  Followed ITIL for Incident, Request, Change and Problem Management using
+                  ServiceNow; participated in client &amp; bridge calls.
+                </li>
+              </ul>
+            </div>
+
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">
+                    AVD Engineer (L1)
+                  </div>
+                  <div class="exp-company">
+                    NTT DATA, Azure Virtual Desktop Practice
+                  </div>
+                </div>
+                <div class="exp-meta">Tenure within NTT DATA role</div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Assisted in deploying and configuring AVD host pools, session hosts and VMs
+                  using Azure Portal.
+                </li>
+                <li>
+                  Supported creation and optimization of master images (pooled &amp; personal)
+                  to standardize performance.
+                </li>
+                <li>
+                  Monitored host performance and health using Azure Monitor and Log Analytics,
+                  enabling early detection of issues.
+                </li>
+                <li>
+                  Troubleshot FSLogix profile containers and storage issues to stabilize user
+                  login experience.
+                </li>
+                <li>
+                  Performed routine AVD operations: patching, updates, autoscaling and
+                  maintenance for compliant, stable environments.
+                </li>
+                <li>
+                  Contributed to automation with PowerShell, Azure CLI and Automation, improving
+                  AVD stability by 35%.
+                </li>
+                <li>
+                  Helped implement Conditional Access, MFA and security controls; supported
+                  user onboarding/offboarding.
+                </li>
+              </ul>
+            </div>
+
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">
+                    Sr. Citrix / System (Windows) Administrator
+                  </div>
+                  <div class="exp-company">
+                    ITC Infotech, Hyderabad
+                  </div>
+                </div>
+                <div class="exp-meta">Aug 2017 – Oct 2022</div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Implemented and administered Citrix XenApp 6.5 / 7.x / 1912 LTSR and
+                  XenDesktop 5.6 / 7.x / 1912 LTSR across global sites.
+                </li>
+                <li>
+                  Managed CVAD 1912 / 2203 LTSR environments supporting 15,000+ concurrent
+                  users, improving platform stability and UX.
+                </li>
+                <li>
+                  Deployed and maintained VDI using PVS and MCS: vDisk creation/versioning,
+                  streaming and golden image lifecycle.
+                </li>
+                <li>
+                  Installed and managed Citrix Provisioning Services, Delivery Controllers,
+                  StoreFront and full site configurations.
+                </li>
+                <li>
+                  Configured Citrix NetScaler 12.1/13.1: load balancing, SSL, monitors,
+                  traffic policies and GSLB failover.
+                </li>
+                <li>
+                  Diagnosed ICA/IMA connectivity, login, profile and performance issues using
+                  Director and EdgeSight, reducing escalations.
+                </li>
+                <li>
+                  Delivered Windows Server/IIS/backend app support, ensuring integration with
+                  Citrix front-end.
+                </li>
+                <li>
+                  Executed monthly patching and deployments; supported Citrix Cloud and Azure
+                  hybrid delivery.
+                </li>
+                <li>
+                  Led XenApp 6.5 → 7.x migrations and modernization projects; increased app
+                  launch success by 15%.
+                </li>
+                <li>
+                  Cut troubleshooting time by 40% via SOPs and runbooks for MFA, vDisk and
+                  NetScaler issues.
+                </li>
+                <li>
+                  Created RCAs and documentation; followed ITIL processes using ServiceNow for
+                  Incident/Change/Problem.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right column -->
+      <aside>
+        <!-- Skills -->
+        <section>
+          <h2>Skills</h2>
+          <div class="card sidebar-card">
+            <div class="skills-grid">
+              <div>
+                <div class="skill-block-title">Citrix</div>
+                <ul>
+                  <li>XenApp/XenDesktop 6.5–2402 LTSR</li>
+                  <li>CVAD 1912 / 2203 / 2402</li>
+                  <li>PVS &amp; MCS provisioning</li>
+                  <li>vDisk streaming &amp; images</li>
+                  <li>StoreFront / Web Interface</li>
+                  <li>Citrix Studio, Director</li>
+                  <li>Policies, Load Evaluators</li>
+                  <li>License Server, Data Store</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-block-title">NetScaler &amp; MFA</div>
+                <ul>
+                  <li>Gateway &amp; Load Balancing</li>
+                  <li>SSL certs &amp; policies</li>
+                  <li>GSLB &amp; monitors</li>
+                  <li>Symantec VIP MFA</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-block-title">AVD &amp; Azure</div>
+                <ul>
+                  <li>Host pools &amp; session hosts</li>
+                  <li>FSLogix profiles</li>
+                  <li>Azure Monitor, Log Analytics</li>
+                  <li>Conditional Access &amp; MFA</li>
+                  <li>Autoscaling &amp; automation</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-block-title">VMware &amp; Windows</div>
+                <ul>
+                  <li>vSphere ESX/ESXi 5.x–6.x</li>
+                  <li>vCenter, HA/DRS</li>
+                  <li>VM templates, cloning</li>
+                  <li>P2V / V2V migrations</li>
+                  <li>Windows 2008–2019, 10/11</li>
+                </ul>
+              </div>
+              <div>
+                <div class="skill-block-title">Tools &amp; Process</div>
+                <ul>
+                  <li>ServiceNow, BMC Remedy</li>
+                  <li>HP SM9, ControlUp</li>
+                  <li>ITIL-based operations</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="badge-row">
+              <span class="badge">Citrix VDI</span>
+              <span class="badge">AVD</span>
+              <span class="badge">NetScaler</span>
+              <span class="badge">FSLogix</span>
+              <span class="badge">VMware</span>
+              <span class="badge">ITIL</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+          <h2>Certifications</h2>
+          <div class="card sidebar-card">
+            <ul class="cert-list">
+              <li class="cert-item">
+                <div class="cert-name">
+                  CCNA 2020: Virtualization Concepts
+                </div>
+                <div class="cert-meta">
+                  Skillsoft &middot; Nov 2025 &middot; ID: 17248289
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-name">
+                  Microsoft Azure Administrator: Management Groups &amp; Resource Groups
+                </div>
+                <div class="cert-meta">
+                  Skillsoft &middot; Nov 2025 &middot; ID: 17248415
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-name">Project Management Foundations</div>
+                <div class="cert-meta">
+                  LinkedIn &middot; Nov 2025
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-name">Learning Virtualization</div>
+                <div class="cert-meta">
+                  LinkedIn &middot; Apr 2025
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-name">GenAI Academy: White Belt</div>
+                <div class="cert-meta">
+                  NTT DATA Inc &middot; Mar 2025 &middot; ID: 13762441
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-name">
+                  Career Essentials in System Administration
+                </div>
+                <div class="cert-meta">
+                  Microsoft &amp; LinkedIn &middot; Jun 2024
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-name">
+                  Citrix XenDesktop 7: Administration &amp; Virtual Machines
+                </div>
+                <div class="cert-meta">
+                  Skillsoft &middot; Jun 2024 &middot; ID: 9608362
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+          <h2>Education</h2>
+          <div class="card sidebar-card">
+            <div><strong>B.Sc (Computers)</strong></div>
+            <div>SVU, India</div>
+            <div class="exp-meta">2012 – 2015</div>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Sai Kiran Sangeeta &mdash; Sr. Citrix / AVD / Windows Administrator
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
